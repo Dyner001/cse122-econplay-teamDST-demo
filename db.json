@@ -1,0 +1,81 @@
+{
+  "users": [
+    { "id": 1, "name": "Nguyễn Văn An", "email": "an@sv.edu.vn", "role": "student", "class": "KT01", "avgScore": 7.4, "status": "active", "createdAt": "2026-01-05T08:00:00Z" },
+    { "id": 2, "name": "Trần Thị Bình", "email": "binh@sv.edu.vn", "role": "student", "class": "KT01", "avgScore": 8.1, "status": "active", "createdAt": "2026-01-05T08:05:00Z" },
+    { "id": 3, "name": "Lê Hoàng Cường", "email": "cuong@sv.edu.vn", "role": "student", "class": "KT02", "avgScore": 6.2, "status": "active", "createdAt": "2026-01-05T08:10:00Z" },
+    { "id": 4, "name": "Phạm Thu Dung", "email": "dung@sv.edu.vn", "role": "student", "class": "KT02", "avgScore": 9.0, "status": "active", "createdAt": "2026-01-06T09:00:00Z" },
+    { "id": 5, "name": "Hoàng Minh Em", "email": "em@sv.edu.vn", "role": "student", "class": "KT01", "avgScore": 5.5, "status": "inactive", "createdAt": "2026-01-06T09:15:00Z" },
+    { "id": 6, "name": "TS. Nguyễn Văn Giảng", "email": "giang@teacher.edu.vn", "role": "teacher", "class": "KT01", "avgScore": 0, "status": "active", "createdAt": "2026-01-01T07:00:00Z" },
+    { "id": 7, "name": "ThS. Lê Thị Hương", "email": "huong@teacher.edu.vn", "role": "teacher", "class": "KT02", "avgScore": 0, "status": "active", "createdAt": "2026-01-01T07:05:00Z" },
+    { "id": 8, "name": "Quản trị viên", "email": "admin@econplay.vn", "role": "admin", "class": "", "avgScore": 0, "status": "active", "createdAt": "2026-01-01T06:00:00Z" }
+  ],
+
+  "topics": [
+    { "id": 1, "name": "Cung - Cầu", "type": "micro", "description": "Quan hệ cung cầu và điểm cân bằng thị trường", "status": "active", "createdAt": "2026-01-02T08:00:00Z" },
+    { "id": 2, "name": "Độ co giãn", "type": "micro", "description": "Co giãn của cầu theo giá, thu nhập", "status": "active", "createdAt": "2026-01-02T08:05:00Z" },
+    { "id": 3, "name": "Chi phí sản xuất", "type": "micro", "description": "Chi phí cố định, biến đổi, chi phí cận biên", "status": "active", "createdAt": "2026-01-02T08:10:00Z" },
+    { "id": 4, "name": "Thị trường độc quyền", "type": "micro", "description": "Độc quyền bán, định giá và sản lượng", "status": "active", "createdAt": "2026-01-02T08:15:00Z" },
+    { "id": 5, "name": "Tổng cầu - Tổng cung", "type": "macro", "description": "Mô hình AD-AS trong kinh tế vĩ mô", "status": "active", "createdAt": "2026-01-02T08:20:00Z" },
+    { "id": 6, "name": "GDP và lạm phát", "type": "macro", "description": "Đo lường sản lượng quốc gia và lạm phát", "status": "active", "createdAt": "2026-01-02T08:25:00Z" },
+    { "id": 7, "name": "Chính sách tài khóa", "type": "macro", "description": "Thuế và chi tiêu chính phủ", "status": "active", "createdAt": "2026-01-02T08:30:00Z" }
+  ],
+
+  "concepts": [
+    { "id": 1, "topicId": 1, "name": "Điểm cân bằng thị trường", "formula": "Qd = Qs", "example": "Cho Qd = 100 - 2P, Qs = -20 + 3P → P* = 24, Q* = 52", "status": "active", "createdAt": "2026-01-03T08:00:00Z" },
+    { "id": 2, "topicId": 1, "name": "Hàm cầu", "formula": "Qd = a - bP (b > 0)", "example": "Qd = 100 - 2P", "status": "active", "createdAt": "2026-01-03T08:05:00Z" },
+    { "id": 3, "topicId": 1, "name": "Hàm cung", "formula": "Qs = c + dP (d > 0)", "example": "Qs = -20 + 3P", "status": "active", "createdAt": "2026-01-03T08:10:00Z" },
+    { "id": 4, "topicId": 2, "name": "Độ co giãn của cầu theo giá", "formula": "Ed = (ΔQ/Q) / (ΔP/P)", "example": "Nếu giá tăng 10% làm cầu giảm 20% → Ed = -2", "status": "active", "createdAt": "2026-01-03T08:15:00Z" },
+    { "id": 5, "topicId": 3, "name": "Chi phí cận biên", "formula": "MC = ΔTC / ΔQ", "example": "TC tăng từ 100 lên 130 khi Q tăng từ 10 lên 12 → MC = 15", "status": "active", "createdAt": "2026-01-03T08:20:00Z" },
+    { "id": 6, "topicId": 5, "name": "Cân bằng vĩ mô", "formula": "AD = AS", "example": "Tổng cầu bằng tổng cung tại mức giá cân bằng", "status": "active", "createdAt": "2026-01-03T08:25:00Z" }
+  ],
+
+  "graphs": [
+    { "id": 1, "conceptId": 1, "name": "Cung - Cầu cơ bản", "type": "supply-demand", "params": { "a": 100, "b": 2, "c": 20, "d": 3 }, "status": "active", "createdAt": "2026-01-04T08:00:00Z" },
+    { "id": 2, "conceptId": 2, "name": "Cầu dịch chuyển", "type": "supply-demand", "params": { "a": 120, "b": 2, "c": 20, "d": 3 }, "status": "active", "createdAt": "2026-01-04T08:05:00Z" },
+    { "id": 3, "conceptId": 3, "name": "Cung dịch chuyển", "type": "supply-demand", "params": { "a": 100, "b": 2, "c": 10, "d": 3 }, "status": "active", "createdAt": "2026-01-04T08:10:00Z" },
+    { "id": 4, "conceptId": 5, "name": "Chi phí cận biên", "type": "cost-curve", "params": { "fixed": 50, "variable": 5 }, "status": "active", "createdAt": "2026-01-04T08:15:00Z" },
+    { "id": 5, "conceptId": 6, "name": "AD-AS", "type": "ad-as", "params": { "adShift": 0, "asShift": 0 }, "status": "active", "createdAt": "2026-01-04T08:20:00Z" }
+  ],
+
+  "simulations": [
+    { "id": 1, "graphId": 1, "name": "Tác động thuế", "policy": "tax", "value": 5, "status": "active", "createdAt": "2026-01-05T08:00:00Z" },
+    { "id": 2, "graphId": 1, "name": "Trợ cấp sản xuất", "policy": "subsidy", "value": 4, "status": "active", "createdAt": "2026-01-05T08:05:00Z" },
+    { "id": 3, "graphId": 1, "name": "Giá trần", "policy": "price-ceiling", "value": 20, "status": "active", "createdAt": "2026-01-05T08:10:00Z" },
+    { "id": 4, "graphId": 2, "name": "Giá sàn", "policy": "price-floor", "value": 30, "status": "active", "createdAt": "2026-01-05T08:15:00Z" },
+    { "id": 5, "graphId": 5, "name": "Kích cầu chính phủ", "policy": "ad-shift", "value": 10, "status": "active", "createdAt": "2026-01-05T08:20:00Z" }
+  ],
+
+  "exercises": [
+    { "id": 1, "topicId": 1, "question": "Cho Qd = 100 - 2P, Qs = -20 + 3P. Tìm P*, Q*.", "answer": "P* = 24, Q* = 52", "explain": "Bước 1: Cho Qd = Qs → 100 - 2P = -20 + 3P. Bước 2: 120 = 5P → P* = 24. Bước 3: Thay P* vào Qd: Q* = 100 - 48 = 52.", "difficulty": "easy", "status": "active", "createdAt": "2026-01-06T08:00:00Z" },
+    { "id": 2, "topicId": 1, "question": "Cho Qd = 80 - 2P, Qs = 10 + 3P. Tính P*, Q*.", "answer": "P* = 14, Q* = 52", "explain": "80 - 2P = 10 + 3P → 70 = 5P → P* = 14. Q* = 80 - 28 = 52.", "difficulty": "easy", "status": "active", "createdAt": "2026-01-06T08:05:00Z" },
+    { "id": 3, "topicId": 2, "question": "Giá tăng từ 10 lên 12, lượng cầu giảm từ 100 xuống 80. Tính độ co giãn của cầu theo giá.", "answer": "Ed ≈ -1.22", "explain": "ΔQ/Q = -20/100 = -0.2. ΔP/P = 2/10 = 0.2. Ed = -0.2 / 0.2 = -1.22 (dùng công thức điểm giữa: Ed = (ΔQ/((Q1+Q2)/2)) / (ΔP/((P1+P2)/2)) ≈ -1.22).", "difficulty": "medium", "status": "active", "createdAt": "2026-01-06T08:10:00Z" },
+    { "id": 4, "topicId": 3, "question": "TC = 100 + 5Q + 0.1Q². Tính MC tại Q = 10.", "answer": "MC = 7", "explain": "MC = dTC/dQ = 5 + 0.2Q. Tại Q = 10: MC = 5 + 2 = 7.", "difficulty": "medium", "status": "active", "createdAt": "2026-01-06T08:15:00Z" },
+    { "id": 5, "topicId": 1, "question": "Chính phủ đánh thuế 2 đơn vị/sản phẩm. Qd = 100 - 2P, Qs = -20 + 3(P - 2). Tìm P*, Q* mới.", "answer": "P* = 25.2, Q* = 49.6", "explain": "Qd = Qs → 100 - 2P = -20 + 3P - 6 → 126 = 5P → P* = 25.2, Q* = 100 - 50.4 = 49.6.", "difficulty": "hard", "status": "active", "createdAt": "2026-01-06T08:20:00Z" },
+    { "id": 6, "topicId": 5, "question": "Nếu tổng cầu tăng 10% và tổng cung không đổi, điều gì xảy ra với mức giá cân bằng?", "answer": "Giá cân bằng tăng", "explain": "AD dịch phải, AS giữ nguyên → điểm cân bằng mới có mức giá cao hơn và sản lượng cao hơn.", "difficulty": "easy", "status": "active", "createdAt": "2026-01-06T08:25:00Z" }
+  ],
+
+  "examSets": [
+    { "id": 1, "name": "Kiểm tra 15 phút - Cung cầu", "topicId": 1, "exerciseIds": [1, 2], "duration": 15, "status": "active", "createdAt": "2026-01-07T08:00:00Z" },
+    { "id": 2, "name": "Bài tập chương 2 - Độ co giãn", "topicId": 2, "exerciseIds": [3], "duration": 30, "status": "active", "createdAt": "2026-01-07T08:05:00Z" },
+    { "id": 3, "name": "Kiểm tra giữa kỳ", "topicId": 1, "exerciseIds": [1, 2, 5], "duration": 60, "status": "active", "createdAt": "2026-01-07T08:10:00Z" },
+    { "id": 4, "name": "Ôn tập chi phí sản xuất", "topicId": 3, "exerciseIds": [4], "duration": 20, "status": "draft", "createdAt": "2026-01-07T08:15:00Z" }
+  ],
+
+  "submissions": [
+    { "id": 1, "exerciseId": 1, "studentId": 1, "answer": "P* = 24, Q* = 52", "score": 10, "criteria": { "graph": 3, "calc": 4, "reasoning": 3 }, "feedback": "Chính xác, trình bày rõ ràng.", "status": "graded", "submittedAt": "2026-01-08T09:00:00Z", "gradedAt": "2026-01-08T10:00:00Z" },
+    { "id": 2, "exerciseId": 1, "studentId": 2, "answer": "P* = 24, Q* = 50", "score": 7, "criteria": { "graph": 2, "calc": 2, "reasoning": 3 }, "feedback": "Tính Q* sai, cần kiểm tra lại bước thay P* vào phương trình.", "status": "graded", "submittedAt": "2026-01-08T09:05:00Z", "gradedAt": "2026-01-08T10:05:00Z" },
+    { "id": 3, "exerciseId": 2, "studentId": 3, "answer": "P* = 14, Q* = 52", "score": null, "criteria": null, "feedback": "", "status": "pending", "submittedAt": "2026-01-08T09:10:00Z", "gradedAt": null },
+    { "id": 4, "exerciseId": 5, "studentId": 4, "answer": "P* = 25, Q* = 50", "score": null, "criteria": null, "feedback": "", "status": "pending", "submittedAt": "2026-01-08T09:15:00Z", "gradedAt": null },
+    { "id": 5, "exerciseId": 3, "studentId": 5, "answer": "", "score": 0, "criteria": { "graph": 0, "calc": 0, "reasoning": 0 }, "feedback": "Không nộp bài.", "status": "rejected", "submittedAt": "2026-01-08T09:20:00Z", "gradedAt": "2026-01-08T11:00:00Z" },
+    { "id": 6, "exerciseId": 1, "studentId": 4, "answer": "P* = 24, Q* = 52", "score": 10, "criteria": { "graph": 3, "calc": 4, "reasoning": 3 }, "feedback": "Hoàn hảo.", "status": "graded", "submittedAt": "2026-01-08T09:25:00Z", "gradedAt": "2026-01-08T10:30:00Z" }
+  ],
+
+  "progressLogs": [
+    { "id": 1, "userId": 1, "action": "view-graph", "targetId": 1, "targetType": "graph", "timestamp": "2026-01-08T14:00:00Z" },
+    { "id": 2, "userId": 1, "action": "run-simulation", "targetId": 1, "targetType": "simulation", "timestamp": "2026-01-08T14:10:00Z" },
+    { "id": 3, "userId": 2, "action": "submit-exercise", "targetId": 1, "targetType": "exercise", "timestamp": "2026-01-08T09:05:00Z" },
+    { "id": 4, "userId": 3, "action": "submit-exercise", "targetId": 2, "targetType": "exercise", "timestamp": "2026-01-08T09:10:00Z" },
+    { "id": 5, "userId": 4, "action": "view-graph", "targetId": 2, "targetType": "graph", "timestamp": "2026-01-08T15:00:00Z" },
+    { "id": 6, "userId": 5, "action": "login", "targetId": null, "targetType": "auth", "timestamp": "2026-01-08T08:00:00Z" }
+  ]
+}
